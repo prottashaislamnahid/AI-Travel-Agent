@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlanPilot — AI Travel Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#home" data-page="home">
+        <span class="logo-mark">P</span>
+        <span class="logo-text">PlanPilot</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"         data-page="home">Home</a></li>
+        <li><a href="#plan"         data-page="plan">Plan a Trip</a></li>
+        <li><a href="#destinations" data-page="destinations">Destinations</a></li>
+        <li><a href="#tools"        data-page="tools">Travel Tools</a></li>
+        <li><a href="#pricing"      data-page="pricing">Pricing</a></li>
+        <li><a href="#about"        data-page="about">About</a></li>
+        <li><a href="#contact"      data-page="contact">Contact</a></li>
+      </ul>
+      <a href="#plan" data-page="plan" class="nav-cta">Plan Now</a>
+      <button class="nav-burger" id="nav-burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#home"         data-page="home">Home</a></li>
+      <li><a href="#plan"         data-page="plan">Plan a Trip</a></li>
+      <li><a href="#destinations" data-page="destinations">Destinations</a></li>
+      <li><a href="#tools"        data-page="tools">Travel Tools</a></li>
+      <li><a href="#pricing"      data-page="pricing">Pricing</a></li>
+      <li><a href="#about"        data-page="about">About</a></li>
+      <li><a href="#contact"      data-page="contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE: HOME
+  ══════════════════════════════════════════════ -->
+  <main id="page-home" class="page active">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        <div class="hero-grain"></div>
+      </div>
+      <div class="hero-content">
+        <span class="hero-eyebrow">AI-Powered Travel Planning</span>
+        <h1 class="hero-title">
+          Your World,<br />
+          <em>Intelligently</em> Mapped.
+        </h1>
+        <p class="hero-sub">
+          PlanPilot uses a 7-step AI reasoning chain to craft hyper-personalized itineraries — from budget hotels to hidden local gems.
+        </p>
+        <div class="hero-actions">
+          <a href="#plan" data-page="plan" class="btn-primary">Start Planning Free</a>
+          <a href="#about" data-page="about" class="btn-ghost">How It Works</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-n">7</span><span class="stat-l">AI Reasoning Steps</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span class="stat-n">150+</span><span class="stat-l">Currencies Supported</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span class="stat-n">∞</span><span class="stat-l">Destinations</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card card-float">
+          <div class="hc-top">
+            <span class="hc-dot"></span>
+            <span class="hc-label">AI Thinking...</span>
+          </div>
+          <div class="hc-steps">
+            <div class="hc-step done">✦ Destination Analysis</div>
+            <div class="hc-step done">✦ Budget Evaluation</div>
+            <div class="hc-step active">✦ Hotel Recommendation</div>
+            <div class="hc-step">✦ Transportation</div>
+            <div class="hc-step">✦ Activities</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section how-section">
+      <div class="section-inner">
+        <div class="section-label">The Process</div>
+        <h2 class="section-title">Three Steps to Your Perfect Trip</h2>
+        <div class="how-grid">
+          <div class="how-card">
+            <div class="how-num">01</div>
+            <h3>Describe Your Dream</h3>
+            <p>Tell PlanPilot where you want to go, your budget, and how many travelers. Plain English — no forms to fill.</p>
+          </div>
+          <div class="how-card">
+            <div class="how-num">02</div>
+            <h3>Watch AI Reason</h3>
+            <p>Our 7-step reasoning chain analyzes destination, budget, hotels, transport, and activities — step by step.</p>
+          </div>
+          <div class="how-card">
+            <div class="how-num">03</div>
+            <h3>Get Your Itinerary</h3>
+            <p>Receive a complete day-by-day travel plan with cost breakdowns, hotel picks, and local tips.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section class="section dest-section">
+      <div class="section-inner">
+        <div class="section-label">Popular Picks</div>
+        <h2 class="section-title">Destinations Travelers Love</h2>
+        <div class="dest-grid">
+          <div class="dest-card" data-query="3-day trip to Tokyo, Japan" data-dest="plan">
+            <div class="dest-img dest-tokyo"></div>
+            <div class="dest-info">
+              <span class="dest-tag">Asia</span>
+              <h3>Tokyo</h3>
+              <p>Japan</p>
+            </div>
+          </div>
+          <div class="dest-card" data-query="5-day romantic trip to Paris, France" data-dest="plan">
+            <div class="dest-img dest-paris"></div>
+            <div class="dest-info">
+              <span class="dest-tag">Europe</span>
+              <h3>Paris</h3>
+              <p>France</p>
+            </div>
+          </div>
+          <div class="dest-card" data-query="7-day adventure trip to Bali, Indonesia" data-dest="plan">
+            <div class="dest-img dest-bali"></div>
+            <div class="dest-info">
+              <span class="dest-tag">Southeast Asia</span>
+              <h3>Bali</h3>
+              <p>Indonesia</p>
+            </div>
+          </div>
+          <div class="dest-card" data-query="4-day city break in New York, USA" data-dest="plan">
+            <div class="dest-img dest-ny"></div>
+            <div class="dest-info">
+              <span class="dest-tag">Americas</span>
+              <h3>New York</h3>
+              <p>USA</p>
+            </div>
+          </div>
+          <div class="dest-card" data-query="6-day safari trip to Nairobi, Kenya" data-dest="plan">
+            <div class="dest-img dest-nairobi"></div>
+            <div class="dest-info">
+              <span class="dest-tag">Africa</span>
+              <h3>Nairobi</h3>
+              <p>Kenya</p>
+            </div>
+          </div>
+          <div class="dest-card" data-query="5-day historical trip to Istanbul, Turkey" data-dest="plan">
+            <div class="dest-img dest-istanbul"></div>
+            <div class="dest-info">
+              <span class="dest-tag">Middle East</span>
+              <h3>Istanbul</h3>
+              <p>Turkey</p>
+            </div>
+          </div>
+        </div>
+        <p class="dest-note">Click any destination to pre-fill the AI planner →</p>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+      <div class="section-inner">
+        <h2>Ready to explore the world?</h2>
+        <p>Let our AI plan your next adventure in under a minute.</p>
+        <a href="#plan" data-page="plan" class="btn-primary">Generate My Itinerary</a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       PAGE: PLAN A TRIP
+  ══════════════════════════════════════════════ -->
+  <main id="page-plan" class="page">
+    <div class="page-hero-thin">
+      <h1>Plan Your Trip</h1>
+      <p>Describe your journey. Our AI will do the rest.</p>
+    </div>
+
+    <div class="section-inner plan-layout">
+
+      <!-- LEFT: Form -->
+      <div class="plan-form-col">
+        <div class="glass-card">
+          <h2 class="card-title">Trip Details</h2>
+
+          <!-- Multi-City Toggle -->
+          <div class="toggle-row">
+            <span>Multi-City Trip</span>
+            <label class="toggle">
+              <input type="checkbox" id="multi-city-toggle" />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+
+          <!-- Single Destination -->
+          <div id="single-dest">
+            <div class="form-group">
+              <label>Where do you want to go?</label>
+              <textarea id="query" rows="3" placeholder="e.g. I want a 5-day trip to Istanbul with my partner on a mid-range budget"></textarea>
+            </div>
+          </div>
+
+          <!-- Multi-City Destinations -->
+          <div id="multi-dest" style="display:none;">
+            <div class="form-group">
+              <label>Cities (add up to 5)</label>
+              <div id="city-inputs">
+                <div class="city-input-row">
+                  <input type="text" class="city-input" placeholder="City 1 — e.g. Paris" />
+                </div>
+                <div class="city-input-row">
+                  <input type="text" class="city-input" placeholder="City 2 — e.g. Amsterdam" />
+                </div>
+              </div>
+              <button type="button" id="add-city-btn" class="btn-text">+ Add City</button>
+            </div>
+            <div class="form-group">
+              <label>Trip description</label>
+              <textarea id="multi-query" rows="2" placeholder="e.g. 10-day Euro trip with friends, budget travel"></textarea>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Budget</label>
+              <select id="budget">
+                <option value="">Any</option>
+                <option value="low">Low Budget</option>
+                <option value="medium">Mid-Range</option>
+                <option value="luxury">Luxury</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Travelers</label>
+              <input type="number" id="travelers" min="1" max="20" placeholder="2" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Trip Type</label>
+            <div class="trip-type-pills" id="trip-type-pills">
+              <button class="pill active" data-type="leisure">Leisure</button>
+              <button class="pill" data-type="adventure">Adventure</button>
+              <button class="pill" data-type="romantic">Romantic</button>
+              <button class="pill" data-type="family">Family</button>
+              <button class="pill" data-type="solo">Solo</button>
+              <button class="pill" data-type="business">Business</button>
+            </div>
+          </div>
+
+          <button id="plan-btn" class="btn-primary full-width">
+            <span id="plan-btn-text">Generate Itinerary</span>
+            <div class="btn-spinner" id="plan-spinner" style="display:none;"></div>
+          </button>
+        </div>
+      </div>
+
+      <!-- RIGHT: Reasoning + Result -->
+      <div class="plan-result-col">
+
+        <!-- Idle State -->
+        <div id="plan-idle" class="idle-state">
+          <div class="idle-icon">✈</div>
+          <p>Your AI-generated itinerary will appear here.</p>
+        </div>
+
+        <!-- Reasoning Stepper (shown during + after generation) -->
+        <div id="plan-stepper" style="display:none;">
+          <div class="glass-card stepper-card">
+            <div class="stepper-header">
+              <h2 class="card-title">AI Reasoning Chain</h2>
+              <span class="step-counter" id="step-counter">Step 1 / 7</span>
+            </div>
+            <!-- Progress bar -->
+            <div class="step-progress-bar">
+              <div class="step-progress-fill" id="step-progress-fill"></div>
+            </div>
+            <!-- Step dots -->
+            <div class="step-dots" id="step-dots">
+              <!-- injected by JS -->
+            </div>
+            <!-- Step Content -->
+            <div class="step-content-area" id="step-content-area">
+              <!-- injected by JS -->
+            </div>
+            <!-- Step Navigation -->
+            <div class="step-nav">
+              <button class="btn-ghost step-nav-btn" id="step-prev" disabled>← Prev</button>
+              <button class="btn-ghost step-nav-btn" id="step-next">Next →</button>
+            </div>
+          </div>
+
+          <!-- Final Itinerary (shown after all steps done) -->
+          <div id="final-itinerary-box" class="glass-card" style="display:none; margin-top:1.5rem;">
+            <h2 class="card-title">📋 Your Itinerary</h2>
+            <div class="markdown-body" id="itinerary-content"></div>
+            <button id="plan-reset-btn" class="btn-ghost" style="margin-top:1.5rem;">Plan Another Trip</button>
+          </div>
+        </div>
+
+        <!-- Error State -->
+        <div id="plan-error" class="error-state" style="display:none;">
+          <p id="plan-error-msg">Something went wrong.</p>
+          <button class="btn-ghost" onclick="document.getElementById('plan-error').style.display='none'">Dismiss</button>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       PAGE: DESTINATIONS
+  ══════════════════════════════════════════════ -->
+  <main id="page-destinations" class="page">
+    <div class="page-hero-thin">
+      <h1>Destinations</h1>
+      <p>Browse popular destinations — click to plan instantly.</p>
+    </div>
+    <div class="section-inner">
+      <div class="filter-bar">
+        <button class="filter-pill active" data-filter="all">All</button>
+        <button class="filter-pill" data-filter="Asia">Asia</button>
+        <button class="filter-pill" data-filter="Europe">Europe</button>
+        <button class="filter-pill" data-filter="Americas">Americas</button>
+        <button class="filter-pill" data-filter="Africa">Africa</button>
+        <button class="filter-pill" data-filter="Middle East">Middle East</button>
+        <button class="filter-pill" data-filter="Southeast Asia">Southeast Asia</button>
+      </div>
+      <div class="dest-grid-full" id="destinations-grid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       PAGE: TRAVEL TOOLS
+  ══════════════════════════════════════════════ -->
+  <main id="page-tools" class="page">
+    <div class="page-hero-thin">
+      <h1>Travel Tools</h1>
+      <p>Weather forecasts, currency converter & more.</p>
+    </div>
+    <div class="section-inner tools-grid">
+
+      <!-- Weather Widget -->
+      <div class="glass-card tool-card">
+        <div class="tool-icon">🌤</div>
+        <h2 class="card-title">Weather Forecast</h2>
+        <div class="form-group">
+          <label>Search City</label>
+          <div class="input-btn-row">
+            <input type="text" id="weather-city" placeholder="e.g. Paris" />
+            <button class="btn-primary" id="weather-btn">Search</button>
+          </div>
+        </div>
+        <div id="weather-result" style="display:none;">
+          <div class="weather-current" id="weather-current"></div>
+          <div class="weather-forecast" id="weather-forecast"></div>
+        </div>
+        <div id="weather-error" class="tool-error" style="display:none;"></div>
+        <div id="weather-loading" class="tool-loading" style="display:none;">Fetching weather...</div>
+      </div>
+
+      <!-- Currency Converter -->
+      <div class="glass-card tool-card">
+        <div class="tool-icon">💱</div>
+        <h2 class="card-title">Currency Converter</h2>
+        <div class="form-group">
+          <label>Amount</label>
+          <input type="number" id="currency-amount" placeholder="100" value="100" min="0" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>From</label>
+            <select id="currency-from">
+              <!-- options injected by JS -->
+            </select>
+          </div>
+          <div class="currency-swap" id="currency-swap-btn" title="Swap currencies">⇄</div>
+          <div class="form-group">
+            <label>To</label>
+            <select id="currency-to">
+              <!-- options injected by JS -->
+            </select>
+          </div>
+        </div>
+        <button class="btn-primary full-width" id="convert-btn">Convert</button>
+        <div id="currency-result" class="currency-result" style="display:none;"></div>
+        <div id="currency-error" class="tool-error" style="display:none;"></div>
+        <div id="currency-loading" class="tool-loading" style="display:none;">Fetching rates...</div>
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       PAGE: PRICING
+  ══════════════════════════════════════════════ -->
+  <main id="page-pricing" class="page">
+    <div class="page-hero-thin">
+      <h1>Pricing</h1>
+      <p>Start free. Upgrade when you're ready.</p>
+    </div>
+    <div class="section-inner pricing-grid">
+
+      <div class="pricing-card">
+        <div class="pricing-tier">Free</div>
+        <div class="pricing-price">$0<span>/month</span></div>
+        <p class="pricing-desc">Perfect for occasional travelers.</p>
+        <ul class="pricing-features">
+          <li>✦ AI Trip Planner</li>
+          <li>✦ 7-Step Reasoning Chain</li>
+          <li>✦ Weather Forecast Tool</li>
+          <li>✦ Currency Converter</li>
+          <li>✦ 5 Plans / month</li>
+          <li class="dim">✦ PDF Export</li>
+          <li class="dim">✦ Multi-city Planning</li>
+          <li class="dim">✦ Saved Itineraries</li>
+        </ul>
+        <a href="#plan" data-page="plan" class="btn-ghost full-width">Get Started</a>
+      </div>
+
+      <div class="pricing-card featured">
+        <div class="pricing-badge">Most Popular</div>
+        <div class="pricing-tier">Pro</div>
+        <div class="pricing-price">$12<span>/month</span></div>
+        <p class="pricing-desc">For frequent travelers who want more.</p>
+        <ul class="pricing-features">
+          <li>✦ Everything in Free</li>
+          <li>✦ Unlimited Plans</li>
+          <li>✦ PDF Export</li>
+          <li>✦ Multi-city Planning</li>
+          <li>✦ Save & Edit Itineraries</li>
+          <li>✦ Priority AI Processing</li>
+          <li class="dim">✦ API Access</li>
+          <li class="dim">✦ White-label</li>
+        </ul>
+        <button class="btn-primary full-width">Coming Soon</button>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-tier">Enterprise</div>
+        <div class="pricing-price">Custom</div>
+        <p class="pricing-desc">For travel agencies & businesses.</p>
+        <ul class="pricing-features">
+          <li>✦ Everything in Pro</li>
+          <li>✦ API Access</li>
+          <li>✦ White-label UI</li>
+          <li>✦ Team Collaboration</li>
+          <li>✦ Custom AI Prompts</li>
+          <li>✦ SLA Support</li>
+          <li>✦ Analytics Dashboard</li>
+          <li>✦ Dedicated Server</li>
+        </ul>
+        <a href="#contact" data-page="contact" class="btn-ghost full-width">Contact Us</a>
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       PAGE: ABOUT
+  ══════════════════════════════════════════════ -->
+  <main id="page-about" class="page">
+    <div class="page-hero-thin">
+      <h1>About PlanPilot</h1>
+      <p>An AI Engineering Portfolio Project.</p>
+    </div>
+    <div class="section-inner about-layout">
+
+      <div class="about-text">
+        <h2>What is PlanPilot?</h2>
+        <p>PlanPilot is an end-to-end AI travel planning agent built as part of an AI Engineering portfolio. It demonstrates chain-of-thought prompting, LangChain LCEL pipelines, FastAPI backends, and production-grade frontend design — all in a single cohesive product.</p>
+
+        <h2>The 7-Step Reasoning Chain</h2>
+        <p>Rather than generating a travel plan in one shot, PlanPilot breaks the problem into 7 sequential reasoning steps — each building on the last. This mirrors how a human expert travel consultant would actually think.</p>
+        <div class="chain-steps">
+          <div class="chain-step"><span>1</span>Destination Analysis</div>
+          <div class="chain-arrow">→</div>
+          <div class="chain-step"><span>2</span>Budget Evaluation</div>
+          <div class="chain-arrow">→</div>
+          <div class="chain-step"><span>3</span>Duration Planning</div>
+          <div class="chain-arrow">→</div>
+          <div class="chain-step"><span>4</span>Hotel Recommendation</div>
+          <div class="chain-arrow">→</div>
+          <div class="chain-step"><span>5</span>Transportation</div>
+          <div class="chain-arrow">→</div>
+          <div class="chain-step"><span>6</span>Activities</div>
+          <div class="chain-arrow">→</div>
+          <div class="chain-step"><span>7</span>Final Itinerary</div>
+        </div>
+
+        <h2>Tech Stack</h2>
+        <div class="tech-badges">
+          <span class="tech-badge">LangChain</span>
+          <span class="tech-badge">FastAPI</span>
+          <span class="tech-badge">GitHub AI Models</span>
+          <span class="tech-badge">GPT-4o mini</span>
+          <span class="tech-badge">Python 3.11</span>
+          <span class="tech-badge">Pydantic v2</span>
+          <span class="tech-badge">Open-Meteo API</span>
+          <span class="tech-badge">ExchangeRate-API</span>
+          <span class="tech-badge">Vanilla JS SPA</span>
+        </div>
+      </div>
+
+      <div class="about-aside">
+        <div class="glass-card about-card">
+          <div class="about-avatar">AI</div>
+          <h3>AI Engineering Portfolio</h3>
+          <p>This project showcases production-level AI application development — from prompt engineering to full-stack deployment.</p>
+          <div class="about-links">
+            <a href="https://github.com" target="_blank" class="btn-ghost full-width">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       PAGE: CONTACT
+  ══════════════════════════════════════════════ -->
+  <main id="page-contact" class="page">
+    <div class="page-hero-thin">
+      <h1>Get in Touch</h1>
+      <p>Have questions or want to collaborate?</p>
+    </div>
+    <div class="section-inner contact-layout">
+
+      <div class="glass-card contact-card">
+        <h2 class="card-title">Send a Message</h2>
+        <div id="contact-form">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" id="contact-name" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="contact-email" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="contact-message" rows="5" placeholder="Tell us about your project or inquiry..."></textarea>
+          </div>
+          <button class="btn-primary full-width" id="contact-submit">Send Message</button>
+        </div>
+        <div id="contact-success" style="display:none;" class="contact-success">
+          <div class="success-icon">✦</div>
+          <h3>Message sent!</h3>
+          <p>We'll get back to you within 24 hours.</p>
+        </div>
+      </div>
+
+      <div class="contact-info">
+        <div class="contact-block">
+          <h3>Or jump straight in</h3>
+          <p>Skip the form and let our AI plan your trip right now — no sign-up required.</p>
+          <a href="#plan" data-page="plan" class="btn-primary">Plan a Trip →</a>
+        </div>
+        <div class="contact-block">
+          <h3>Portfolio</h3>
+          <p>This project is part of an AI Engineering portfolio exploring LangChain, chain-of-thought prompting, and production AI deployments.</p>
+          <a href="#about" data-page="about" class="btn-ghost">Learn More →</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">P</span>
+        <span class="logo-text">PlanPilot</span>
+        <p>AI-powered travel planning.<br />Built with LangChain & GitHub AI Models.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#plan" data-page="plan">Plan a Trip</a>
+          <a href="#tools" data-page="tools">Travel Tools</a>
+          <a href="#pricing" data-page="pricing">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about" data-page="about">About</a>
+          <a href="#contact" data-page="contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 PlanPilot — AI Engineering Portfolio Project. Powered by LangChain & GitHub AI Models.</p>
+    </div>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
